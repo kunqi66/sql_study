@@ -1,0 +1,15 @@
+CREATE DATABASE ch1;
+
+USE ch1;
+
+CREATE TABLE `tea`(
+    `id` INT PRIMARY KEY AUTO_INCREMENT,
+    `name` VARCHAR(20),
+    `salary` DOUBLE
+);
+
+INSERT INTO tea VALUES(1,'kk',30000);
+
+INSERT INTO tea VALUES(NULL,'ll',10000);
+
+SELECT * FROM tea;
